@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rido Juana | Personal Website</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #080b14;
+  color: #f5f5f5;
+  line-height: 1.7;
+}
+
+header {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  padding: 15px 7%;
+  background: rgba(8,11,20,.94);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 100;
+  border-bottom: 1px solid #20283a;
+}
+
+.logo {
+  color: #58a6ff;
+  font-size: 21px;
+  font-weight: bold;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 15px;
+  font-size: 13px;
+}
+
+nav a:hover {
+  color: #58a6ff;
+}
+
+section {
+  padding: 100px 8% 60px;
+  scroll-margin-top: 55px;
+}
+
+.home {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.profile-img {
+  width: 155px;
+  height: 155px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #58a6ff;
+  margin-bottom: 20px;
+}
+
+.home h1 {
+  font-size: 38px;
+  margin: 10px 0;
+}
+
+.home h1 span {
+  color: #58a6ff;
+}
+
+.home p {
+  color: #aab4c5;
+  max-width: 500px;
+  margin: auto;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 25px;
+  padding: 12px 25px;
+  background: #267de8;
+  color: white;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: .3s;
+}
+
+.btn:hover {
+  background: #145bb5;
+  transform: translateY(-3px);
+}
+
+.title {
+  text-align: center;
+  font-size: 29px;
+  margin-bottom: 30px;
+}
+
+.title span {
+  color: #58a6ff;
+}
+
+.card {
+  background: #111827;
+  border: 1px solid #263247;
+  padding: 25px;
+  border-radius: 14px;
+  margin-bottom: 18px;
+  transition: .3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  border-color: #58a6ff;
+}
+
+.card h3 {
+  color: #58a6ff;
+  margin-bottom: 10px;
+}
+
+.card p {
+  color: #b8c2d1;
+}
+
+.skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  justify-content: center;
+}
+
+.skill {
+  background: #14243d;
+  color: #79b8ff;
+  border: 1px solid #29476d;
+  padding: 10px 17px;
+  border-radius: 8px;
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+
+.gallery img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 10px;
+  background: #182236;
+}
+
+.contact {
+  text-align: center;
+}
+
+footer {
+  text-align: center;
+  padding: 25px;
+  background: #05070d;
+  color: #8995a8;
+  font-size: 13px;
+}
+
+.menu-btn {
+  display: none;
+  background: none;
+  color: white;
+  border: none;
+  font-size: 25px;
+}
+
+@media(max-width:600px) {
+  header {
+    padding: 13px 5%;
+  }
+
+  .menu-btn {
+    display: block;
+  }
+
+  nav {
+    display: none;
+    position: absolute;
+    top: 58px;
+    right: 0;
+    width: 100%;
+    background: #101827;
+    padding: 15px;
+  }
+
+  nav.active {
+    display: flex;
+    flex-direction: column;
+  }
+
+  nav a {
+    padding: 10px;
+    margin: 0;
+  }
+
+  .home h1 {
+    font-size: 31px;
+  }
+
+  section {
+    padding-left: 6%;
+    padding-right: 6%;
+  }
+
+  .gallery img {
+    height: 125px;
+  }
+}
+
+.reveal {
+  opacity: 0;
+  transform: translateY(25px);
+  transition: .7s;
+}
+
+.reveal.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">RIDO.</div>
+  <button class="menu-btn" id="menuBtn">☰</button>
+  <nav id="nav">
+    <a href="#home">Home</a>
+    <a href="#about">Profil</a>
+    <a href="#education">Pendidikan</a>
+    <a href="#skills">Keahlian</a>
+    <a href="#gallery">Galeri</a>
+    <a href="#contact">Kontak</a>
+  </nav>
+</header>
+
+<section class="home" id="home">
+  <div>
+    <!-- Ganti URL foto dengan foto milikmu -->
+    <img class="profile-img"
+    src="https://placehold.co/300x300/111827/58a6ff?text=RIDO"
+    alt="Foto Rido Juana">
+
+    <p>WELCOME TO MY PERSONAL WEBSITE</p>
+    <h1>Halo, Saya <span>Rido Juana</span></h1>
+    <p>
+      Mahasiswa Pendidikan Teknologi Informasi.
+      Terus belajar, berkembang, dan menciptakan hal baru
+      melalui teknologi.
+    </p>
+    <a href="#about" class="btn">Kenali Saya</a>
+  </div>
+</section>
+
+<section id="about" class="reveal">
+  <h2 class="title">Tentang <span>Saya</span></h2>
+  <div class="card">
+    <h3>Perkenalkan, Saya Rido Juana</h3>
+    <p>
+      Saya adalah mahasiswa Pendidikan Teknologi Informasi
+      yang memiliki ketertarikan pada dunia teknologi,
+      komputer, desain.
+      Saya senang mempelajari hal-hal baru dan mengembangkan
+      kemampuan
+    </p>
+  </div>
+</section>
+
+<section id="education" class="reveal">
+  <h2 class="title">Pendidikan <span>Saya</span></h2>
+  <div class="card">
+    <h3>Universitas Pendidikan Mandalika</h3>
+    <p>Program Studi: Pendidikan Teknologi Informasi</p>
+    <p>Fakultas: Sains dan Teknik Terapan</p>
+  </div>
+</section>
+
+<section id="skills" class="reveal">
+  <h2 class="title">Keahlian <span>Saya</span></h2>
+  <div class="skills">
+    <div class="skill">HTML</div>
+    <div class="skill">CSS</div>
+    <div class="skill">JavaScript</div>
+    <div class="skill">Microsoft Office</div>
+    <div class="skill">Desain Digital</div>
+    <div class="skill">Komputer</div>
+  </div>
+</section>
+
+<section id="gallery" class="reveal">
+  <h2 class="title">Galeri <span>Saya</span></h2>
+  <div class="gallery">
+    <img src="https://placehold.co/400x300/111827/58a6ff?text=Foto+1" alt="Galeri 1">
+    <img src="https://placehold.co/400x300/111827/58a6ff?text=Foto+2" alt="Galeri 2">
+    <img src="https://placehold.co/400x300/111827/58a6ff?text=Foto+3" alt="Galeri 3">
+    <img src="https://placehold.co/400x300/111827/58a6ff?text=Foto+4" alt="Galeri 4">
+  </div>
+</section>
+
+<section id="contact" class="contact reveal">
+  <h2 class="title">Hubungi <span>Saya</span></h2>
+  <div class="card">
+    <h3>Mari Terhubung!</h3>
+    <p>Terima kasih sudah mengunjungi website pribadi saya.</p>
+    <a href="https://instagram.com/" class="btn"
+       target="_blank">Instagram</a>
+  </div>
+</section>
+
+<footer>
+  © <span id="year"></span> Rido Juana. All Rights Reserved.
+</footer>
+
+<script>
+const menuBtn = document.getElementById("menuBtn");
+const nav = document.getElementById("nav");
+
+menuBtn.addEventListener("click", () => {
+  nav.classList.toggle("active");
+});
+
+document.querySelectorAll("nav a").forEach(link => {
+  link.addEventListener("click", () => {
+    nav.classList.remove("active");
+  });
+});
+
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add("show");
+    }
+  });
+}, { threshold: 0.12 });
+
+document.querySelectorAll(".reveal").forEach(el => {
+  observer.observe(el);
+});
+
+document.getElementById("year").textContent =
+  new Date().getFullYear();
+</script>
+
+</body>
+</html>
